@@ -1,7 +1,7 @@
 # Wordpress-Docker
 Containerize and deploy a WordPress application using Docker and Docker Compose
 
-###📌 Project Overview
+### 📌 Project Overview
 
 The application consists of two Docker containers:
 
@@ -10,7 +10,7 @@ MariaDB — the relational database used by WordPress
 
 Docker Compose is used to orchestrate both services and configure their communication through a dedicated Docker network.
 
-###🛠️ Technologies Used
+### 🛠️ Technologies Used
 -Docker
 -Docker Compose
 -WordPress
@@ -19,7 +19,7 @@ Docker Compose is used to orchestrate both services and configure their communic
 -Docker Volumes
 -Docker Bridge Networks
 
-###⚙️ Configuration
+### ⚙️ Configuration
 
 The deployment uses environment variables for database and WordPress configuration.
 
@@ -31,7 +31,7 @@ cp .env.example .env
 
 Then update the values as required.
 
-###🐳 Docker Compose Configuration
+### 🐳 Docker Compose Configuration
 
 The docker-compose.yml file defines two services:
 
@@ -56,7 +56,7 @@ The MariaDB container:
 -Is accessible only through the Docker network
 -Uses a restart policy
 
-###💾 Persistent Storage
+### 💾 Persistent Storage
 
 Two Docker named volumes are used:
 
